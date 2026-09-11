@@ -29,7 +29,5 @@
 
 - **[Trade-Republic-Dashboard](https://github.com/paolo2004/Trade-Republic-Dashboard)** – Interaktives Dashboard zur Portfolio- & Performance-Analyse
 - **[3D_Labyrinth_Game](https://github.com/paolo2004/3D_Labyrinth_Game)** – Browserbasiertes 3D-Spiel (HTML/CSS/JavaScript), entwickelt im Rahmen eines Erasmus+ BIP
-- **[Bitcoin_Price_prediction](https://github.com/paolo2004/Bitcoin_Price_prediction)** – Machine-Learning-Modell zur Kursvorhersage
-- **[LSTM_Projekt](https://github.com/paolo2004/LSTM_Projekt)** – LSTM-Netzwerk für Zeitreihenanalyse
-
+- 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=paolo2004&show_icons=true&theme=default)

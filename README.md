@@ -27,7 +27,7 @@
 
 ### 📌 Projekt-Highlights
 
-- **[Trade-Republic-Dashboard](https://github.com/paolo2004/Trade-Republic-Dashboard)** – Interaktives Dashboard zur Portfolio- & Performance-Analyse
+- **[Portfolio-Insights-Dashboard](https://github.com/paolo2004/Portfolio-Insights-Dashboard)** – Interaktives Dashboard zur Portfolio- & Performance-Analyse
 - **[3D_Labyrinth_Game](https://github.com/paolo2004/3D_Labyrinth_Game)** – Browserbasiertes 3D-Spiel (HTML/CSS/JavaScript), entwickelt im Rahmen eines Erasmus+ BIP
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=paolo2004&show_icons=true&theme=default)
